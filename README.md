@@ -1,63 +1,37 @@
-<h1 align="center">Hey, I'm Anirudh 👋</h1>
+<a href="https://anirudhkaplish.github.io/portfolio/"><img src="assets/bench.jpg" width="100%" alt="Anirudh Kaplish. Six things I built, standing on a green cutting mat. Click to open the 3D portfolio."></a>
 
-<p align="center">
-  <b>Full-stack developer · CSE @ VIT Chennai</b><br>
-  I build products end to end, from the database to the last pixel, and ship them where people can actually use them.
+I build web apps, the APIs and databases behind them, and now and then a machine learning prototype.
+
+**[Open the 3D workbench](https://anirudhkaplish.github.io/portfolio/)** and pick the projects up, or go straight to my [resume](https://anirudhkaplish.github.io/portfolio/AnirudhResume.pdf), [LinkedIn](https://www.linkedin.com/in/anirudhkaplish/) or [email](mailto:anirudh23.dev@gmail.com).
+
+### On the bench
+
+<p>
+  <a href="https://anirudhkaplish.github.io/portfolio/work/deskdeck/"><img src="assets/deskdeck.jpg" width="32%" alt="DeskDeck: an old Android phone on a metal stand"></a>
+  <a href="https://anirudhkaplish.github.io/portfolio/work/swiftmile/"><img src="assets/swiftmile.jpg" width="32%" alt="SwiftMile: a parcel with a shipping label"></a>
+  <a href="https://anirudhkaplish.github.io/portfolio/work/safe-mind/"><img src="assets/safe-mind.jpg" width="32%" alt="SAFE-MIND: two overlapping lenses over printed text"></a>
+  <a href="https://anirudhkaplish.github.io/portfolio/work/gympass/"><img src="assets/gympass.jpg" width="32%" alt="GymPass Prime: a black membership card on a weight plate"></a>
+  <a href="https://anirudhkaplish.github.io/portfolio/work/voicecart/"><img src="assets/voicecart.jpg" width="32%" alt="VoiceCart: a microphone beside a receipt printer"></a>
+  <a href="https://anirudhkaplish.github.io/portfolio/work/postboard/"><img src="assets/postboard.jpg" width="32%" alt="Postboard: a cork board with paper notes"></a>
 </p>
 
-<p align="center">
-  <a href="https://anirudhkaplish.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/anirudhkaplish/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:anirudh23.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+Each picture opens a short case study: the problem, what I built, one decision and what is still unfinished.
 
----
-
-### 🚀 Flagship: DeskDeck
-
-<a href="https://github.com/AnirudhKaplish/deskdeck">
-  <img src="https://raw.githubusercontent.com/AnirudhKaplish/deskdeck/main/docs/hero-0.6.png" alt="DeskDeck" width="100%">
-</a>
-
-**Turns an old Android phone into a glass dashboard for your PC.** Live system stats, AI coding quotas, music and one-tap shortcuts over USB or Wi-Fi. Windows, Linux and macOS. No root, no account, no cloud.
-
-[▶ Try it in the browser](https://anirudhkaplish.github.io/deskdeck/) · [Download](https://github.com/AnirudhKaplish/deskdeck/releases/latest) · [Source](https://github.com/AnirudhKaplish/deskdeck)
-
----
-
-### 🛠️ Selected work
-
-| Project | What it is | Stack | |
-|---|---|---|---|
-| [**SAFE-MIND**](https://github.com/AnirudhKaplish/safe-mind) | Consent-gated depression risk screening. Two models must agree, every result is explained, and a smart contract enforces consent. | Python · BERT · Solidity | Research |
-| [**GymPass Prime**](https://github.com/AnirudhKaplish/GymPass) | Gym marketplace: owners publish plans, members buy access and walk in with a QR code. | Go · Next.js · Firebase | |
-| [**SwiftMile**](https://github.com/AnirudhKaplish/swiftmile) | Last-mile delivery SaaS with pincode zone detection, rate engine and role-based dashboards. | Next.js · Prisma · TypeScript | |
-| [**VoiceCart**](https://github.com/AnirudhKaplish/VoiceCart) | Voice-first grocery shopping. Just say what you need. | Next.js · Web Speech API | [Live](https://anirudhkaplish.github.io/VoiceCart/) |
-| [**Postboard**](https://github.com/AnirudhKaplish/postboard) | Full-stack community board with auth, posts, likes and comments. | React · Express · Postgres | |
-| [**CampusHire**](https://github.com/AnirudhKaplish/CampusHire-Portal) | Placement management for students, TPOs and management. | MERN | |
-| [**Annapoorna**](https://github.com/AnirudhKaplish/Annapoorna) | Routes surplus food from hotels to NGOs. | Next.js | [Live](https://anirudhkaplish.github.io/Annapoorna/) |
+- **DeskDeck** turns an old Android phone into a live dashboard for a PC. Kotlin and .NET. My redesign and extension of PhoneBox, an MIT-licensed project. [Try it](https://anirudhkaplish.github.io/deskdeck/), [code](https://github.com/AnirudhKaplish/deskdeck)
+- **SwiftMile** runs last-mile delivery, with pincode zones and a rate engine that shows its working. Next.js and Prisma. [Code](https://github.com/AnirudhKaplish/swiftmile)
+- **SAFE-MIND** screens a person's own posts for depression risk, only with consent. Two models must agree. A research prototype and not a diagnosis, built with Archita Gupta and guided by Dr. Jayanthi R. Python and Solidity. [Code](https://github.com/AnirudhKaplish/safe-mind)
+- **GymPass Prime** lets gym members buy hours and punch in with a QR that works once and lasts 60 seconds. Go and Next.js. [Code](https://github.com/AnirudhKaplish/GymPass)
+- **VoiceCart** splits a spoken sentence into a grocery list. Next.js and the Web Speech API. [Try it](https://anirudhkaplish.github.io/VoiceCart/), [code](https://github.com/AnirudhKaplish/VoiceCart)
+- **Postboard** is a community board tested on both SQLite and Postgres with every push. React and Express. [Try it](https://postboard-two.vercel.app), [code](https://github.com/AnirudhKaplish/postboard)
 
 <details>
-<summary><b>Smaller builds</b></summary>
+<summary>Smaller builds</summary>
+<br>
 
-- [**QRify**](https://github.com/AnirudhKaplish/qrify): QR generator with branding and day/night modes · [Live](https://anirudhkaplish.github.io/qrify/)
-- [**QR Generator**](https://github.com/AnirudhKaplish/qr_generator): the same idea as a Flutter app
-- [**Go To-Do**](https://github.com/AnirudhKaplish/to-do-list): Go REST API with a drag-and-drop frontend
-- [**PrivGuard**](https://github.com/AnirudhKaplish/PrivGuard): encrypted client-server messaging with Flask and Fernet
+[QRify](https://github.com/AnirudhKaplish/qrify) makes QR codes with logos and custom colours. [QR Generator](https://github.com/AnirudhKaplish/qr_generator) does the same as a Flutter app. [CampusHire](https://github.com/AnirudhKaplish/CampusHire-Portal) manages campus placements. [Re-Dish](https://github.com/AnirudhKaplish/Re-Dish) and [Annapoorna](https://github.com/AnirudhKaplish/Annapoorna) move surplus food to NGOs. [PrivGuard](https://github.com/AnirudhKaplish/PrivGuard) shows how an encrypted tunnel works. [Go To-Do](https://github.com/AnirudhKaplish/to-do-list) is a task list with a Go API.
 
 </details>
 
----
+### Right now
 
-### 🧰 Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,java,cpp&theme=dark" alt="Languages"><br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,flutter&theme=dark" alt="Frameworks"><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,firebase,supabase&theme=dark" alt="Data"><br>
-  <img src="https://skillicons.dev/icons?i=docker,aws,vercel,git,githubactions,figma&theme=dark" alt="Tools">
-</p>
-
----
-
-<p align="center"><i>Open to full-time roles and interesting collaborations. Say hi.</i></p>
+I am a digital marketing intern at Tez Minds Software, where I was an SDE intern before that. I am open to analytics, consulting and software roles.
