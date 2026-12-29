@@ -5,7 +5,7 @@
 <h2 align="center"><a href="https://anirudhkaplish.github.io/portfolio/">PORTFOLIO</a></h2>
 
 <p align="center">
-  <a href="https://anirudhkaplish.github.io/portfolio/"><img src="assets/workbench.jpg" width="100%" alt="Six things I built, standing on a green cutting mat. Opens my portfolio."></a>
+  <a href="https://anirudhkaplish.github.io/portfolio/"><img src="assets/portfolio.jpg" width="100%" alt="The home page of my portfolio: six things I built, standing on a green cutting mat."></a>
 </p>
 
 <h2 align="center">Projects</h2>
